@@ -1,0 +1,1 @@
+Aid plan introduced by the U.S. in 1947 to help European countries devastated by WWII
