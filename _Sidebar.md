@@ -1,2 +1,2 @@
 * [Timeline](Timeline)
-  * [Protestant Reformation](protestant-reformation)
+  * [1517 - Protestant Reformation](protestant-reformation)
